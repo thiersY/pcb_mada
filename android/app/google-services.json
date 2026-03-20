@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1016781643622",
+    "project_id": "ketrika-pcb",
+    "storage_bucket": "ketrika-pcb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016781643622:android:2a93843b52e7b8d54fb2a7",
+        "android_client_info": {
+          "package_name": "com.example.amplifier_android_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2s4NBWKIuEf-wMRcDvIxqkBNiu0kFYbY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
